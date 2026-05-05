@@ -1,3 +1,78 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 body {
-    background-color: cadetblue;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+
+/* Container como flex */
+.container {
+    width: 80%;
+    margin: 20px auto;
+    display: flex;
+    flex-wrap: wrap;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Header ocupa tudo */
+header {
+    width: 100%;
+    background: #222;
+    color: white;
+    padding: 20px;
+}
+
+/* Menu */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    background: #444;
+    padding: 6px 10px;
+    border-radius: 5px;
+}
+
+/* Section (lado esquerdo) */
+section {
+    width: 70%;
+    display: flex;
+    gap: 15px;
+    padding: 20px;
+}
+
+/* Articles */
+article {
+    flex: 1;
+    background: #fafafa;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+/* Aside (lado direito) */
+aside {
+    width: 30%;
+    padding: 20px;
+    background: #eee;
+}
+
+/* Footer ocupa tudo */
+footer {
+    width: 100%;
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
 }
